@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Pony Express</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Times New Roman', serif;
+            margin: 20px;
+            padding: 0;
+            max-width: 1200px;
+        }
+        h1 {
+            font-size: 1.5em;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .paragraph {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 8px;
+            margin-bottom: 16px;
+        }
+        .word-pair {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .phonetic {
+            font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', sans-serif;
+            font-size: 0.75em;
+            color: #888;
+            line-height: 1.2;
+        }
+        .word {
+            font-size: 1em;
+            color: #1a1a1a;
+            font-weight: bold;
+            line-height: 1.3;
+        }
+        .text {
+            font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', sans-serif;
+            font-size: 0.75em;
+            color: #888;
+        }
+        .text-word {
+            font-size: 1em;
+            color: #1a1a1a;
+            font-weight: bold;
+        }
+        
+        @media screen and (max-width: 480px) {
+            body {
+                margin: 10px;
+                font-size: 14px;
+            }
+            h1 {
+                font-size: 1.2em;
+                margin-bottom: 15px;
+            }
+            .paragraph {
+                gap: 3px 6px;
+            }
+            .phonetic {
+                font-size: 0.7em;
+            }
+            .word {
+                font-size: 0.9em;
+            }
+        }
+        
+        @media screen and (min-width: 768px) {
+            body {
+                margin: 30px;
+                font-size: 16px;
+            }
+            h1 {
+                font-size: 1.5em;
+            }
+        }
+        
+        @media screen and (min-width: 1024px) {
+            body {
+                margin: 40px;
+                font-size: 18px;
+            }
+            h1 {
+                font-size: 1.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>The Pony Express</h1>
+    <div class="paragraph">
+        <div class="word-pair"><span class="text">24-4-3</span><span class="text-word">24-4-3</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">The</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈpəʊni]</span><span class="word">Pony</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪkˈsprɛs]</span><span class="word">Express</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[ɪn]</span><span class="word">①In</span></div>
+        <div class="word-pair"><span class="text">1848,</span><span class="text-word">1848,</span></div>
+        <div class="word-pair"><span class="phonetic">[ɡəʊld]</span><span class="word">gold</span></div>
+        <div class="word-pair"><span class="phonetic">[wɒz]</span><span class="word">was</span></div>
+        <div class="word-pair"><span class="phonetic">[faʊnd]</span><span class="word">found</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪn]</span><span class="word">in</span></div>
+        <div class="word-pair"><span class="phonetic">[ˌkælɪˈfɔːniə.]</span><span class="word">California.</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈθaʊzᵊndz]</span><span class="word">Thousands</span></div>
+        <div class="word-pair"><span class="phonetic">[ɒv]</span><span class="word">of</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈpiːpᵊl]</span><span class="word">people</span></div>
+        <div class="word-pair"><span class="phonetic">[rʌʃt]</span><span class="word">rushed</span></div>
+        <div class="word-pair"><span class="phonetic">[ðeə.]</span><span class="word">there.</span></div>
+        <div class="word-pair"><span class="phonetic">[bʌt]</span><span class="word">But</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">the</span></div>
+        <div class="word-pair"><span class="phonetic">[treɪn]</span><span class="word">train</span></div>
+        <div class="word-pair"><span class="phonetic">[laɪn]</span><span class="word">line</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[tuː]</span><span class="word">to</span></div>
+        <div class="word-pair"><span class="phonetic">[ˌkælɪˈfɔːniə]</span><span class="word">California</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈwɒzᵊnt]</span><span class="word">wasn't</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈfɪnɪʃt]</span><span class="word">finished</span></div>
+        <div class="word-pair"><span class="phonetic">[ənˈtɪl]</span><span class="word">until</span></div>
+        <div class="word-pair"><span class="text">1869.</span><span class="text-word">1869.</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪt]</span><span class="word">It</span></div>
+        <div class="word-pair"><span class="phonetic">[tʊk]</span><span class="word">took</span></div>
+        <div class="word-pair"><span class="phonetic">[ə]</span><span class="word">a</span></div>
+        <div class="word-pair"><span class="phonetic">[lɒŋ]</span><span class="word">long</span></div>
+        <div class="word-pair"><span class="phonetic">[taɪm]</span><span class="word">time</span></div>
+        <div class="word-pair"><span class="phonetic">[tuː]</span><span class="word">to</span></div>
+        <div class="word-pair"><span class="phonetic">[raɪd]</span><span class="word">ride</span></div>
+        <div class="word-pair"><span class="phonetic">[ə]</span><span class="word">a</span></div>
+        <div class="word-pair"><span class="phonetic">[hɔːs]</span><span class="word">horse</span></div>
+        <div class="word-pair"><span class="phonetic">[frɒm]</span><span class="word">from</span></div>
+        <div class="word-pair"><span class="phonetic">[ˌkælɪˈfɔːniə]</span><span class="word">California</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[tuː]</span><span class="word">to</span></div>
+        <div class="word-pair"><span class="phonetic">[mɪˈzʊəri.]</span><span class="word">Missouri.</span></div>
+        <div class="word-pair"><span class="phonetic">[wɒt]</span><span class="word">What</span></div>
+        <div class="word-pair"><span class="phonetic">[wʊd]</span><span class="word">would</span></div>
+        <div class="word-pair"><span class="phonetic">[juː]</span><span class="word">you</span></div>
+        <div class="word-pair"><span class="phonetic">[duː]</span><span class="word">do</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪf]</span><span class="word">if</span></div>
+        <div class="word-pair"><span class="phonetic">[juː]</span><span class="word">you</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈwɒntɪd]</span><span class="word">wanted</span></div>
+        <div class="word-pair"><span class="phonetic">[tuː]</span><span class="word">to</span></div>
+        <div class="word-pair"><span class="phonetic">[sɛnd]</span><span class="word">send</span></div>
+        <div class="word-pair"><span class="phonetic">[ə]</span><span class="word">a</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈmɛsɪʤ?]</span><span class="word">message?</span></div>
+        <div class="word-pair"><span class="phonetic">[wɛl,]</span><span class="word">Well,</span></div>
+        <div class="word-pair"><span class="phonetic">[juː]</span><span class="word">you</span></div>
+        <div class="word-pair"><span class="phonetic">[kʊd]</span><span class="word">could</span></div>
+        <div class="word-pair"><span class="phonetic">[juːz]</span><span class="word">use</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">the</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[ˈpəʊni]</span><span class="word">Pony</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪkˈsprɛs.]</span><span class="word">Express.</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[ɪn]</span><span class="word">②In</span></div>
+        <div class="word-pair"><span class="text">1860</span><span class="text-word">1860</span></div>
+        <div class="word-pair"><span class="phonetic">[ænd]</span><span class="word">and</span></div>
+        <div class="word-pair"><span class="text">1861,</span><span class="text-word">1861,</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">the</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈpəʊni]</span><span class="word">Pony</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪkˈsprɛs]</span><span class="word">Express</span></div>
+        <div class="word-pair"><span class="phonetic">[wɒz]</span><span class="word">was</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">the</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈfɑːstɪst]</span><span class="word">fastest</span></div>
+        <div class="word-pair"><span class="phonetic">[weɪ]</span><span class="word">way</span></div>
+        <div class="word-pair"><span class="phonetic">[tuː]</span><span class="word">to</span></div>
+        <div class="word-pair"><span class="phonetic">[ɡɛt]</span><span class="word">get</span></div>
+        <div class="word-pair"><span class="phonetic">[njuːz]</span><span class="word">news</span></div>
+        <div class="word-pair"><span class="phonetic">[tuː]</span><span class="word">to</span></div>
+        <div class="word-pair"><span class="phonetic">[ænd]</span><span class="word">and</span></div>
+        <div class="word-pair"><span class="phonetic">[frɒm]</span><span class="word">from</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">the</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[wɛst.]</span><span class="word">West.</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">The</span></div>
+        <div class="word-pair"><span class="phonetic">[rəʊd]</span><span class="word">road</span></div>
+        <div class="word-pair"><span class="phonetic">[wɒz]</span><span class="word">was</span></div>
+        <div class="word-pair"><span class="phonetic">[əˈraʊnd]</span><span class="word">around</span></div>
+        <div class="word-pair"><span class="text">2,000</span><span class="text-word">2,000</span></div>
+        <div class="word-pair"><span class="phonetic">[maɪlz]</span><span class="word">miles</span></div>
+        <div class="word-pair"><span class="phonetic">[lɒŋ.]</span><span class="word">long.</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪt]</span><span class="word">It</span></div>
+        <div class="word-pair"><span class="phonetic">[tʊk]</span><span class="word">took</span></div>
+        <div class="word-pair"><span class="phonetic">[məʊst]</span><span class="word">most</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈpiːpᵊl]</span><span class="word">people</span></div>
+        <div class="word-pair"><span class="phonetic">[wiːks]</span><span class="word">weeks</span></div>
+        <div class="word-pair"><span class="phonetic">[ɔː]</span><span class="word">or</span></div>
+        <div class="word-pair"><span class="phonetic">[mʌnθs]</span><span class="word">months</span></div>
+        <div class="word-pair"><span class="phonetic">[tuː]</span><span class="word">to</span></div>
+        <div class="word-pair"><span class="phonetic">[raɪd]</span><span class="word">ride</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[ðæt]</span><span class="word">that</span></div>
+        <div class="word-pair"><span class="phonetic">[fɑː.]</span><span class="word">far.</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">The</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈpəʊni]</span><span class="word">Pony</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪkˈsprɛs]</span><span class="word">Express</span></div>
+        <div class="word-pair"><span class="phonetic">[kʊd]</span><span class="word">could</span></div>
+        <div class="word-pair"><span class="phonetic">[meɪk]</span><span class="word">make</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪt]</span><span class="word">it</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪn]</span><span class="word">in</span></div>
+        <div class="word-pair"><span class="phonetic">[ʤʌst]</span><span class="word">just</span></div>
+        <div class="word-pair"><span class="text">10</span><span class="text-word">10</span></div>
+        <div class="word-pair"><span class="phonetic">[deɪz.]</span><span class="word">days.</span></div>
+        <div class="word-pair"><span class="phonetic">[ðəʊz]</span><span class="word">Those</span></div>
+        <div class="word-pair"><span class="phonetic">[spiːdz]</span><span class="word">speeds</span></div>
+        <div class="word-pair"><span class="phonetic">[wɜːr]</span><span class="word">were</span></div>
+        <div class="word-pair"><span class="phonetic">[ʌnˈhɜːd]</span><span class="word">unheard</span></div>
+        <div class="word-pair"><span class="phonetic">[ɒv]</span><span class="word">of</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[ðɛn.]</span><span class="word">then.</span></div>
+        <div class="word-pair"><span class="phonetic">[haʊ]</span><span class="word">How</span></div>
+        <div class="word-pair"><span class="phonetic">[dɪd]</span><span class="word">did</span></div>
+        <div class="word-pair"><span class="phonetic">[ðeɪ]</span><span class="word">they</span></div>
+        <div class="word-pair"><span class="phonetic">[duː]</span><span class="word">do</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪt?]</span><span class="word">it?</span></div>
+        <div class="word-pair"><span class="phonetic">[wɛl,]</span><span class="word">Well,</span></div>
+        <div class="word-pair"><span class="phonetic">[ðeɪ]</span><span class="word">they</span></div>
+        <div class="word-pair"><span class="phonetic">[hæd]</span><span class="word">had</span></div>
+        <div class="word-pair"><span class="phonetic">[ə]</span><span class="word">a</span></div>
+        <div class="word-pair"><span class="phonetic">[ɡʊd]</span><span class="word">good</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈsɪstəm.]</span><span class="word">system.</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">③The</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈpəʊni]</span><span class="word">Pony</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪkˈsprɛs]</span><span class="word">Express</span></div>
+        <div class="word-pair"><span class="phonetic">[hæd]</span><span class="word">had</span></div>
+        <div class="word-pair"><span class="text">184</span><span class="text-word">184</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈsteɪʃᵊnz]</span><span class="word">stations</span></div>
+        <div class="word-pair"><span class="phonetic">[əˈlɒŋ]</span><span class="word">along</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">the</span></div>
+        <div class="word-pair"><span class="phonetic">[rəʊd.]</span><span class="word">road.</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">The</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈsteɪʃᵊnz]</span><span class="word">stations</span></div>
+        <div class="word-pair"><span class="phonetic">[wɜːr]</span><span class="word">were</span></div>
+        <div class="word-pair"><span class="phonetic">[əˈbaʊt]</span><span class="word">about</span></div>
+        <div class="word-pair"><span class="text">10</span><span class="text-word">10</span></div>
+        <div class="word-pair"><span class="phonetic">[maɪlz]</span><span class="word">miles</span></div>
+        <div class="word-pair"><span class="phonetic">[əˈpɑːt.]</span><span class="word">apart.</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[ðɪs]</span><span class="word">This</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪz]</span><span class="word">is</span></div>
+        <div class="word-pair"><span class="phonetic">[əˈbaʊt]</span><span class="word">about</span></div>
+        <div class="word-pair"><span class="phonetic">[haʊ]</span><span class="word">how</span></div>
+        <div class="word-pair"><span class="phonetic">[fɑːr]</span><span class="word">far</span></div>
+        <div class="word-pair"><span class="phonetic">[ə]</span><span class="word">a</span></div>
+        <div class="word-pair"><span class="phonetic">[hɔːs]</span><span class="word">horse</span></div>
+        <div class="word-pair"><span class="phonetic">[kʊd]</span><span class="word">could</span></div>
+        <div class="word-pair"><span class="phonetic">[rʌn]</span><span class="word">run</span></div>
+        <div class="word-pair"><span class="phonetic">[bɪˈfɔː]</span><span class="word">before</span></div>
+        <div class="word-pair"><span class="phonetic">[taɪəd.]</span><span class="word">tired.</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">The</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈraɪdə]</span><span class="word">rider</span></div>
+        <div class="word-pair"><span class="phonetic">[wʊd]</span><span class="word">would</span></div>
+        <div class="word-pair"><span class="phonetic">[swɪʧ]</span><span class="word">switch</span></div>
+        <div class="word-pair"><span class="phonetic">[tuː]</span><span class="word">to</span></div>
+        <div class="word-pair"><span class="phonetic">[ə]</span><span class="word">a</span></div>
+        <div class="word-pair"><span class="phonetic">[njuː]</span><span class="word">new</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[hɔːs]</span><span class="word">horse</span></div>
+        <div class="word-pair"><span class="phonetic">[æt]</span><span class="word">at</span></div>
+        <div class="word-pair"><span class="phonetic">[iːʧ]</span><span class="word">each</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈsteɪʃᵊn.]</span><span class="word">station.</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈɛvri]</span><span class="word">Every</span></div>
+        <div class="word-pair"><span class="text">75-100</span><span class="text-word">75-100</span></div>
+        <div class="word-pair"><span class="phonetic">[maɪlz,]</span><span class="word">miles,</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">the</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈraɪdə]</span><span class="word">rider</span></div>
+        <div class="word-pair"><span class="phonetic">[wʊd]</span><span class="word">would</span></div>
+        <div class="word-pair"><span class="phonetic">[ɡɛt]</span><span class="word">get</span></div>
+        <div class="word-pair"><span class="phonetic">[tuː]</span><span class="word">to</span></div>
+        <div class="word-pair"><span class="phonetic">[ə]</span><span class="word">a</span></div>
+        <div class="word-pair"><span class="phonetic">[həʊm]</span><span class="word">home</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈsteɪʃᵊn,]</span><span class="word">station,</span></div>
+        <div class="word-pair"><span class="phonetic">[weə]</span><span class="word">where</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[ˈraɪdəz]</span><span class="word">riders</span></div>
+        <div class="word-pair"><span class="phonetic">[wʊd]</span><span class="word">would</span></div>
+        <div class="word-pair"><span class="phonetic">[rɛst.]</span><span class="word">rest.</span></div>
+        <div class="word-pair"><span class="phonetic">[bɪˈfɔː]</span><span class="word">Before</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈrɛstɪŋ,]</span><span class="word">resting,</span></div>
+        <div class="word-pair"><span class="phonetic">[hiː]</span><span class="word">he</span></div>
+        <div class="word-pair"><span class="phonetic">[wʊd]</span><span class="word">would</span></div>
+        <div class="word-pair"><span class="phonetic">[ɡɪv]</span><span class="word">give</span></div>
+        <div class="word-pair"><span class="phonetic">[hɪz]</span><span class="word">his</span></div>
+        <div class="word-pair"><span class="phonetic">[meɪl]</span><span class="word">mail</span></div>
+        <div class="word-pair"><span class="phonetic">[bæɡ]</span><span class="word">bag</span></div>
+        <div class="word-pair"><span class="phonetic">[tuː]</span><span class="word">to</span></div>
+        <div class="word-pair"><span class="phonetic">[ə]</span><span class="word">a</span></div>
+        <div class="word-pair"><span class="phonetic">[njuː]</span><span class="word">new</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈraɪdə.]</span><span class="word">rider.</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">The</span></div>
+        <div class="word-pair"><span class="phonetic">[meɪl]</span><span class="word">mail</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[ˈnɛvə]</span><span class="word">never</span></div>
+        <div class="word-pair"><span class="phonetic">[stɒpt]</span><span class="word">stopped</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈmuːvɪŋ,]</span><span class="word">moving,</span></div>
+        <div class="word-pair"><span class="phonetic">[waɪl]</span><span class="word">while</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">the</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈhɔːsɪz]</span><span class="word">horses</span></div>
+        <div class="word-pair"><span class="phonetic">[ænd]</span><span class="word">and</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈraɪdəz]</span><span class="word">riders</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈrɛstɪd.]</span><span class="word">rested.</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[ɪt]</span><span class="word">④It</span></div>
+        <div class="word-pair"><span class="phonetic">[wɒz]</span><span class="word">was</span></div>
+        <div class="word-pair"><span class="phonetic">[tʌf]</span><span class="word">tough</span></div>
+        <div class="word-pair"><span class="phonetic">[tuː]</span><span class="word">to</span></div>
+        <div class="word-pair"><span class="phonetic">[raɪd]</span><span class="word">ride</span></div>
+        <div class="word-pair"><span class="phonetic">[fɔː]</span><span class="word">for</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">the</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈpəʊni]</span><span class="word">Pony</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪkˈsprɛs.]</span><span class="word">Express.</span></div>
+        <div class="word-pair"><span class="phonetic">[iːʧ]</span><span class="word">Each</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈraɪdə]</span><span class="word">rider</span></div>
+        <div class="word-pair"><span class="phonetic">[hæd]</span><span class="word">had</span></div>
+        <div class="word-pair"><span class="phonetic">[tuː]</span><span class="word">to</span></div>
+        <div class="word-pair"><span class="phonetic">[weɪ]</span><span class="word">weigh</span></div>
+        <div class="word-pair"><span class="phonetic">[lɛs]</span><span class="word">less</span></div>
+        <div class="word-pair"><span class="phonetic">[ðæn]</span><span class="word">than</span></div>
+        <div class="word-pair"><span class="text">125</span><span class="text-word">125</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[paʊndz.]</span><span class="word">pounds.</span></div>
+        <div class="word-pair"><span class="phonetic">[spiːd]</span><span class="word">Speed</span></div>
+        <div class="word-pair"><span class="phonetic">[wɒz]</span><span class="word">was</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">the</span></div>
+        <div class="word-pair"><span class="phonetic">[kiː.]</span><span class="word">key.</span></div>
+        <div class="word-pair"><span class="phonetic">[məʊst]</span><span class="word">Most</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈraɪdəz]</span><span class="word">riders</span></div>
+        <div class="word-pair"><span class="phonetic">[wɜː]</span><span class="word">were</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈtiːneɪʤ]</span><span class="word">teenage</span></div>
+        <div class="word-pair"><span class="phonetic">[bɔɪz.]</span><span class="word">boys.</span></div>
+        <div class="word-pair"><span class="phonetic">[ðeɪ]</span><span class="word">They</span></div>
+        <div class="word-pair"><span class="phonetic">[rəʊd]</span><span class="word">rode</span></div>
+        <div class="word-pair"><span class="phonetic">[ʌp]</span><span class="word">up</span></div>
+        <div class="word-pair"><span class="phonetic">[tuː]</span><span class="word">to</span></div>
+        <div class="word-pair"><span class="text">100</span><span class="text-word">100</span></div>
+        <div class="word-pair"><span class="phonetic">[maɪlz]</span><span class="word">miles</span></div>
+        <div class="word-pair"><span class="phonetic">[ə]</span><span class="word">a</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[deɪ.]</span><span class="word">day.</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">The</span></div>
+        <div class="word-pair"><span class="phonetic">[raɪd]</span><span class="word">ride</span></div>
+        <div class="word-pair"><span class="phonetic">[kʊd]</span><span class="word">could</span></div>
+        <div class="word-pair"><span class="phonetic">[biː]</span><span class="word">be</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈdeɪnʤᵊrəs.]</span><span class="word">dangerous.</span></div>
+        <div class="word-pair"><span class="phonetic">[əˈtæks]</span><span class="word">Attacks</span></div>
+        <div class="word-pair"><span class="phonetic">[baɪ]</span><span class="word">by</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈləʊkᵊl]</span><span class="word">local</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈpiːpᵊl]</span><span class="word">people</span></div>
+        <div class="word-pair"><span class="phonetic">[wɜː]</span><span class="word">were</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈkɒmən.]</span><span class="word">common.</span></div>
+        <div class="word-pair"><span class="phonetic">[bʌt]</span><span class="word">But</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪn]</span><span class="word">in</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪts]</span><span class="word">its</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈrʌnɪŋ]</span><span class="word">running</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[taɪm,]</span><span class="word">time,</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">the</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈpəʊni]</span><span class="word">Pony</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪkˈsprɛs]</span><span class="word">Express</span></div>
+        <div class="word-pair"><span class="phonetic">[lɒst]</span><span class="word">lost</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈəʊnli]</span><span class="word">only</span></div>
+        <div class="word-pair"><span class="phonetic">[wʌn]</span><span class="word">one</span></div>
+        <div class="word-pair"><span class="phonetic">[meɪl]</span><span class="word">mail</span></div>
+        <div class="word-pair"><span class="phonetic">[bæɡ.]</span><span class="word">bag.</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">⑤The</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈpəʊni]</span><span class="word">Pony</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪkˈsprɛs]</span><span class="word">Express</span></div>
+        <div class="word-pair"><span class="phonetic">[fɪld]</span><span class="word">filled</span></div>
+        <div class="word-pair"><span class="phonetic">[ən]</span><span class="word">an</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪmˈpɔːtᵊnt]</span><span class="word">important</span></div>
+        <div class="word-pair"><span class="phonetic">[rəʊl]</span><span class="word">role</span></div>
+        <div class="word-pair"><span class="phonetic">[fɔːr]</span><span class="word">for</span></div>
+        <div class="word-pair"><span class="phonetic">[ə]</span><span class="word">a</span></div>
+        <div class="word-pair"><span class="phonetic">[taɪm,]</span><span class="word">time,</span></div>
+        <div class="word-pair"><span class="phonetic">[bʌt]</span><span class="word">but</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪt]</span><span class="word">it</span></div>
+        <div class="word-pair"><span class="phonetic">[dɪd]</span><span class="word">did</span></div>
+        <div class="word-pair"><span class="phonetic">[nɒt]</span><span class="word">not</span></div>
+        <div class="word-pair"><span class="phonetic">[lɑːst.]</span><span class="word">last.</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">The</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈsɪvᵊl]</span><span class="word">Civil</span></div>
+        <div class="word-pair"><span class="phonetic">[wɔː]</span><span class="word">War</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[ˈstɑːtɪd]</span><span class="word">started</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪn]</span><span class="word">in</span></div>
+        <div class="word-pair"><span class="text">1861.</span><span class="text-word">1861.</span></div>
+        <div class="word-pair"><span class="phonetic">[θɪŋz]</span><span class="word">Things</span></div>
+        <div class="word-pair"><span class="phonetic">[ɡɒt]</span><span class="word">got</span></div>
+        <div class="word-pair"><span class="phonetic">[wɜːs]</span><span class="word">worse</span></div>
+        <div class="word-pair"><span class="phonetic">[wɛn]</span><span class="word">when</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">the</span></div>
+        <div class="word-pair"><span class="phonetic">[fɜːst]</span><span class="word">first</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈtɛlɪɡrɑːf]</span><span class="word">telegraph</span></div>
+        <div class="word-pair"><span class="phonetic">[laɪn]</span><span class="word">line</span></div>
+        <div class="word-pair"><span class="phonetic">[tuː]</span><span class="word">to</span></div>
+        <div class="word-pair"><span class="phonetic">[ˌkælɪˈfɔːniə]</span><span class="word">California</span></div>
+        <div class="word-pair"><span class="phonetic">[wɒz]</span><span class="word">was</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈfɪnɪʃt]</span><span class="word">finished</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈleɪtə]</span><span class="word">later</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[ðæt]</span><span class="word">that</span></div>
+        <div class="word-pair"><span class="phonetic">[jɪə.]</span><span class="word">year.</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈpiːpᵊl]</span><span class="word">People</span></div>
+        <div class="word-pair"><span class="phonetic">[kʊd]</span><span class="word">could</span></div>
+        <div class="word-pair"><span class="phonetic">[sɛnd]</span><span class="word">send</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈmɛsɪʤɪz]</span><span class="word">messages</span></div>
+        <div class="word-pair"><span class="phonetic">[baɪ]</span><span class="word">by</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈtɛlɪɡrɑːf]</span><span class="word">telegraph</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈɪnstəntli.]</span><span class="word">instantly.</span></div>
+        <div class="word-pair"><span class="phonetic">[suːn]</span><span class="word">Soon</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">the</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈpəʊni]</span><span class="word">Pony</span></div>
+        <div class="word-pair"><span class="phonetic">[ɪkˈsprɛs]</span><span class="word">Express</span></div>
+        <div class="word-pair"><span class="phonetic">[kləʊzd.]</span><span class="word">closed.</span></div>
+    </div>
+    <div class="paragraph">
+        <div class="word-pair"><span class="phonetic">[bʌt]</span><span class="word">But</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">the</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈstɔːri]</span><span class="word">story</span></div>
+        <div class="word-pair"><span class="phonetic">[ɒv]</span><span class="word">of</span></div>
+        <div class="word-pair"><span class="phonetic">[ðə]</span><span class="word">the</span></div>
+        <div class="word-pair"><span class="phonetic">[breɪv]</span><span class="word">brave</span></div>
+        <div class="word-pair"><span class="phonetic">[ˈraɪdəz]</span><span class="word">riders</span></div>
+        <div class="word-pair"><span class="phonetic">[lɪvz]</span><span class="word">lives</span></div>
+        <div class="word-pair"><span class="phonetic">[ɒn.]</span><span class="word">on.</span></div>
+    </div>
+</body>
+</html>
